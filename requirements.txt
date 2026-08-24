@@ -1,0 +1,25 @@
+# FDE 智能业务平台 — 依赖清单
+# 安装：pip install -r requirements.txt
+
+# 前端（MVP 用 Streamlit 多页面）
+streamlit>=1.35
+
+# LLM 调用（DeepSeek 走 OpenAI 兼容接口）
+openai>=1.30
+python-dotenv>=1.0
+
+# Agent 编排
+langgraph>=0.2
+
+# 知识库 / 向量（R2 智能问答）
+chromadb>=0.5
+sentence-transformers>=3.0
+requests>=2.31  # 智谱 embedding API 调用用
+
+# 报告导出（R3）
+reportlab>=4.0
+python-docx>=1.1
+
+# 数据处理 / 图表（通用）
+pandas>=2.0
+matplotlib>=3.8

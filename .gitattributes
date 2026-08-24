@@ -1,0 +1,8 @@
+# 跨平台换行符统一（GitHub 推荐）：检出时按平台转换，入库统一 LF
+* text=auto
+
+*.py text
+*.md text
+*.txt text
+*.html text
+*.json text

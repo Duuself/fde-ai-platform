@@ -1,0 +1,29 @@
+# ===== 密钥与本地配置（绝不提交，防泄露） =====
+.env
+.env.*
+!.env.example
+
+# ===== Python 缓存 / 虚拟环境 =====
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# ===== 数据（模拟库可由 data/init_db.py 重建） =====
+data/*.db
+data/*.sqlite
+# 向量库（ChromaDB 持久化，本地重建）与上传的知识库原文
+data/chroma_db/
+data/kb/
+
+# ===== IDE / 编辑器 =====
+.idea/
+.vscode/
+*.swp
+
+# ===== 日志 / 临时 =====
+*.log
+tmp/
+.pytest_cache/
